@@ -190,11 +190,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 
   window.addEventListener('wheel', function (e) {
     var n = list.length; if (n < 2) return;
-    var se = document.scrollingElement || document.documentElement;
-    if (se.scrollHeight <= window.innerHeight + 40) return;
-    var r = stage.getBoundingClientRect(), vh = window.innerHeight, mid = (r.top + r.bottom) / 2;
-    if (mid < vh * 0.2 || mid > vh * 0.8) return;
-    var dy = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaY; if (Math.abs(dy) < 2) return;
+    var t = e.target; if (!t || !t.closest || !t.closest('.case')) return;
+    var raw = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    var dy = e.deltaMode === 1 ? raw * 40 : raw; if (Math.abs(dy) < 2) return;
     var dir = dy > 0 ? 1 : -1;
     if ((dir > 0 && cur >= n - 1) || (dir < 0 && cur <= 0)) return;
     e.preventDefault();
