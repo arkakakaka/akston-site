@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Works · Akston Agency</title>
+<meta name="description" content="Apps and websites built by Akston: payments, e-commerce, productivity and AI products.">
+<link rel="canonical" href="https://akston.agency/works">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Akston">
+<meta property="og:title" content="Works · Akston Agency">
+<meta property="og:description" content="Apps and websites built by Akston: payments, e-commerce, productivity and AI products.">
+<meta property="og:url" content="https://akston.agency/works">
+<meta property="og:image" content="https://akston.agency/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a{color:#000;text-decoration:none}a:hover{color:#6E6E73}
+.frow a{color:#6E6E73}.frow a:hover{color:#000}
+a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3px}
+
+.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:999px;font-family:inherit;font-size:15px;font-weight:500;letter-spacing:-0.01em;cursor:pointer;background:transparent;color:#6E6E73}
+.tabs button[aria-pressed="true"]{background:#fff;color:#000;box-shadow:0 1px 3px rgba(0,0,0,0.12)}
+.flip span{position:absolute;left:0;right:0;top:0;white-space:nowrap;transition:transform .8s cubic-bezier(0.28,0.11,0.32,1),opacity .6s cubic-bezier(0.28,0.11,0.32,1)}
+.flip .cat{transform:translateY(-70%);opacity:0;transition-delay:.06s}
+.case:hover .flip .geo{transform:translateY(70%);opacity:0}
+.case:hover .flip .cat{transform:translateY(0);opacity:1}
+.case:hover .flip .geo{transition-delay:0s}
+#dots button{width:28px;height:28px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#dots span{display:block;width:7px;height:7px;border-radius:50%;transition:background .3s;background:#D2D2D7}
+#dots button[aria-pressed="true"] span{background:#000}
+.place{width:100%;display:flex;align-items:flex-start;gap:12px;padding:14px 0;background:transparent;border:0;color:#000;font-family:inherit;cursor:pointer;text-align:left;transition:opacity .2s}
+#places.has-sel .place:not([aria-pressed="true"]){opacity:.45}
+.pdot{flex:none;width:7px;height:7px;margin-top:5px;border-radius:50%;background:#000}
+.place[aria-pressed="true"] .pdot{box-shadow:0 0 0 5px rgba(0,0,0,0.12)}
+#akston-globe{cursor:grab;touch-action:pan-y}
+#akston-globe.dragging{cursor:grabbing}
+@media (prefers-reduced-motion: reduce){.flip span{transition:none}}
+</style>
+</head>
+<body>
+<div style="background: #FFFFFF; color: #000000; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; display: flow-root; padding-top: 16px">
+
+<header style="position: sticky; top: 16px; z-index: 10; margin: 0; padding: 0 20px; pointer-events: none">
+<div style="pointer-events: auto; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 30px; padding: 11px 24px 11px 22px; border-radius: 999px; background: rgba(245,245,247,0.72); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border: 1px solid rgba(0,0,0,0.06)">
+<a href="/" style="font-size: 23px; font-weight: 700; letter-spacing: -0.065em; line-height: 1">akston</a>
+<nav aria-label="Main menu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-size: 15px; font-weight: 500; letter-spacing: -0.01em">
+<a href="/works" aria-current="page" style="color: #6E6E73">Works</a>
+<a href="/services">Services</a>
+<a href="/about">About</a>
+</nav>
+</div>
+</header>
+
+<section id="cases" style="padding: clamp(40px, 5vw, 72px) 0 clamp(24px, 3vw, 40px)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 40px">
+<h1 style="margin: 0 0 32px; font-size: clamp(22px, 2.4vw, 34px); font-weight: 500; line-height: 1.25; letter-spacing: -0.022em"><span style="color: #86868B">Work by Akston.</span> Apps and websites that get you paid.</h1>
+<div class="tabs" role="group" aria-label="Filter work" style="align-self: flex-start; display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: #F5F5F7; border-radius: 999px"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="apps" aria-pressed="false">Apps</button><button type="button" data-filter="web" aria-pressed="false">Websites</button></div>
+</div>
+<div style="position: relative; margin-top: clamp(24px, 3vw, 40px)">
+<div id="stage" style="position: relative; height: calc(clamp(300px, 52vw, 780px) * 0.631 + 112px); overflow: hidden; perspective: 1600px">
+<article class="case" data-kind="apps" style="position: absolute; left: 50%; top: 0; width: clamp(300px, 52vw, 780px); margin-left: calc(clamp(300px, 52vw, 780px) / -2); will-change: transform, opacity; transform-origin: 50% 45%">
+<img src="/myb-macbook-iphone.webp" alt="myB on a MacBook and an iPhone: week calendar on the Mac, budget on the iPhone" width="1596" height="1007" draggable="false" style="width: 100%; height: auto; display: block; user-select: none">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 8px; text-align: center">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em">myB — budget and tasks</h3>
+<span class="flip" style="position: relative; display: block; width: 100%; height: 24px; overflow: hidden; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #6E6E73"><span class="geo">Vietnam</span><span class="cat">Productivity app</span></span>
+</div>
+</article>
+<article class="case" data-kind="web" style="position: absolute; left: 50%; top: 0; width: clamp(300px, 52vw, 780px); margin-left: calc(clamp(300px, 52vw, 780px) / -2); will-change: transform, opacity; transform-origin: 50% 45%; opacity: 0">
+<img src="/store-studio-display.webp" alt="Catalog of handwriting workbooks for kids, shown on an Apple Studio Display" width="1596" height="1007" draggable="false" style="width: 100%; height: auto; display: block; user-select: none" loading="lazy">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 8px; text-align: center">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em">Learning materials store for kids</h3>
+<span class="flip" style="position: relative; display: block; width: 100%; height: 24px; overflow: hidden; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #6E6E73"><span class="geo">Russia</span><span class="cat">E‑commerce</span></span>
+</div>
+</article>
+<article class="case" data-kind="web" style="position: absolute; left: 50%; top: 0; width: clamp(300px, 52vw, 780px); margin-left: calc(clamp(300px, 52vw, 780px) / -2); will-change: transform, opacity; transform-origin: 50% 45%; opacity: 0">
+<img src="/runforge-studio-display.webp" alt="Runforge website about cloud machines for coding agents, shown on an Apple Studio Display" width="1596" height="1007" draggable="false" style="width: 100%; height: auto; display: block; user-select: none" loading="lazy">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 8px; text-align: center">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em">Runforge — cloud for coding agents</h3>
+<span class="flip" style="position: relative; display: block; width: 100%; height: 24px; overflow: hidden; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #6E6E73"><span class="geo">Vietnam</span><span class="cat">AI infrastructure</span></span>
+</div>
+</article>
+<div id="dots" role="group" aria-label="Choose a case" style="position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; gap: 2px"></div>
+</div>
+</div>
+</section>
+
+
+<section id="contact" style="padding: clamp(24px, 4vw, 56px) 20px 0">
+<div style="background: #000000; color: #FFFFFF; border-radius: 28px">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(80px, 10vw, 150px) clamp(20px, 4vw, 40px); display: flex; justify-content: center">
+<div style="min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
+<h2 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 500; line-height: 1.2; letter-spacing: -0.025em"><span style="color: #86868B">Have a project in mind?</span> Let’s build it together.</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 20px; font-size: 15px">
+<a href="https://myb-book.netlify.app/#utJuuHazw4Yc8n" target="_blank" rel="noopener" style="background: #FFFFFF; color: #000000; padding: 13px 18px; border-radius: 6px; font-weight: 500; letter-spacing: -0.01em">Book a call</a>
+<span style="color: #A1A1A6">or</span>
+<a href="mailto:hello@akston.agency" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px">drop us an email</a>
+</div>
+</div>
+</div>
+</div>
+<footer style="padding: clamp(56px, 6vw, 88px) 20px 20px; display: flex; flex-direction: column; gap: clamp(56px, 7vw, 104px)">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 0">
+<div style="flex: 1 1 33%; min-width: 200px"><span style="font-size: 27px; font-weight: 700; letter-spacing: -0.065em; line-height: 1">akston</span></div>
+<p style="flex: 1 1 42%; min-width: 260px; margin: 0; font-size: clamp(24px, 2.4vw, 32px); font-weight: 500; line-height: 1.2; letter-spacing: -0.025em">Remote team,<br>serving clients worldwide.</p>
+<div style="flex: 1 1 25%; min-width: 180px; display: flex; flex-direction: column; gap: 16px; font-size: 15px; letter-spacing: -0.01em">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6E6E73">Email</span><a href="mailto:hello@akston.agency">hello@akston.agency</a></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6E6E73">WhatsApp</span><a href="https://wa.me/arkadiigusev" target="_blank" rel="noopener">Click here</a></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6E6E73">Telegram</span><a href="https://t.me/arkadiigusev" target="_blank" rel="noopener">Click here</a></div>
+</div>
+</div>
+<div class="frow" style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; font-size: 14px; color: #6E6E73">
+<div>© 2026 Akston</div>
+<a href="https://www.instagram.com/akston.agency/" target="_blank" rel="noopener">Instagram</a>
+<a href="/privacy" style="justify-self: end">Privacy Policy</a>
+</div>
+</footer>
+</section>
+
+</div>
+<script>
+(function () {
+  'use strict';
+  var LAND = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAX/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///f///8YAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//z/////gAAAWAAIoAAAfAAAAAAAAAAAAAAAAAOT/8f////8AAAPwAAAAAAAAcAAAAAAAAAAAAAADgAMfwf////+AAADAAAAAAAAAOAAAAAAAAAAAAAAE/jrjgAP///+AAAAAAAAHgAAf/8AAfAAAAAAAAAAdAAncAAD///+AAAAAAAA4AAH//4AAAAAAAAAAAAAf+x+/4AB///4AAAAAAABgDC/////wDAAAAAAEAAAZ/4M//gB///4AAAAAAABwHf/////7//AAAAB//wPof8+Hv4A///wAAAA/8AADHf////////+G8wH/////243vF8Af/8AAAAD//xn//v////////////B////////+B/g//gAAAAH//5///////////////PH////////8P9Af8AH4AAP7+H///////////////AA////////NA+AP4ADgAA/3////////////////+AD///////8APMAHwAAAAD/P////////////////8AD///////4APwADgAAAAH/P//////////////w/gAA/QH////4APzAAAAAAAH/D////////////+VhgAAAHAB////8AP/gAAAAAMAOD////////////4AHgAAAYAA/////wH/gAAAAAOBuP////////////wAPgAAAAAAX////+f/4AAAAA2Ax/////////////gAPAAAAAAAH////+f/+AAAAB3n//////////////8AOAAAAAAAB/////f/+AAAABnn///////////////AIAAAAAAAB//////9yAAAAAEf//////////////9AAAAAAAAAAf/////+HAAAAAH///////////////8AAAAAAAAAAf/////+BgAAAAD///////////////4AAAAAAAAAAf//////wAAAAAB///zf//////////yAAAAAAAAAAf/////zAAAAAAB/z/gP//////////jAAAAAAAAAAf/////gAAAAAA/wc/gH/////////+DAAAAAAAAAAf/////AAAAAAA/wGfnn/////////4AAAAAAAAAAAf////+AAAAAAA/ACZ//////////3gGAAAAAAAAAAP////8AAAAAAA/AAM//////////hwEAAAAAAAAAAP////4AAAAAAAcPkAf/////////4wcAAAAAAAAAAH////4AAAAAAAN/wAA/////////wz8AAAAAAAAAAB////wAAAAAAAf/gAB/////////4PgAAAAAAAAAAA////AAAAAAAA//8cB/////////4EAAAAAAAAAAAA////AAAAAAAB///f//////////4AAAAAAAAAAAAAf/5BAAAAAAAB//////z///////4AAAAAAAAAAAAAb/gBgAAAAAAH//////5///////4AAAAAAAAAAAAAF/gBgAAAAAAP////+/4P//////wAAAAAAAAAAAAAE/gAAAAAAAAP/////f+wH/////gAAAAAAAAAAAAAAfgAAAAAAAAf/////P/4D/////IAAAAAAAAAAAAAAPgA4AAAAAAf/////v/8D//f/4AAAAAAAAAAAAAAAPwwMAAAAAAf/////n/4A/8P+QAAAAAAAAAAAAAAAPxwBwAAAAAf/////n/wAfwH+wAAAAAAAAAAAAAAAB/gAAAAAAAf/////z/gAfgH+AMAAAAAAAAAAAAAAAX8AAAAAAAf/////z+AAfAB/AIAAAAAAAAAAAAAAAB+AAAAAAAf/////94AAeAB/gIAAAAAAAAAAAAAAAAMAAAAAAAf//////AAAPAA/gIAAAAAAAAAAAAAAAAEDwAAAAAf/////+MAAOAAngEAAAAAAAAAAAAAAAAGH/gAAAAH//////8AAGAACACAAAAAAAAAAAAAAAABv/wAAAAH//////8AAFAAgADAAAAAAAAAAAAAAAAAP/4AAAAD//////4AABgAwABAAAAAAAAAAAAAAAAAP//gAAAA/H////wAAAACYBgAAAAAAAAAAAAAAAAAP//wAAAAAA////wAAAADYDgAAAAAAAAAAAAAAAAAP//wAAAAAA////gAAAAB4PgAAAAAAAAAAAAAAAAAf//4AAAAAA///+AAAAAA4/gQAAAAAAAAAAAAAAAA///+AAAAAA///8AAAAAAYfEGAAAAAAAAAAAAAAAA////gAAAAA///4AAAAAAefYDYAAAAAAAAAAAAAAA////8AAAAAf//4AAAAAAOCcD/AAAAAAAAAAAAAAA/////AAAAAP//wAAAAAAGAAAfiAAAAAAAAAAAAAA/////gAAAAP//wAAAAAAD4AAPwAAAAAAAAAAAAAAf////gAAAAH//wAAAAAAAOggPYAAAAAAAAAAAAAAP////AAAAAH//4AAAAAAAACAAMAAAAAAAAAAAAAAP///+AAAAAH//4AAAAAAAAAAAAAAAAAAAAAAAAAAH///8AAAAAH//4AAAAAAAAAHjAAAAAAAAAAAAAAAH///8AAAAAP//4IAAAAAAAAvjAAAAAAAAAAAAAAAD///8AAAAAP//4cAAAAAAAB/jgAAAAAAAAAAAAAAA///8AAAAAP//x4AAAAAAAH/7gAAAAAAAAAAAAAAAf//8AAAAAP//B4AAAAAAAH//wAAAAAAAAAAAAAAAf//4AAAAAH/+B4AAAAAAAf//4AAAAAAAAAAAAAAAf//4AAAAAH//BwAAAAAAB///8AAAAAAAAAAAAAAAf//gAAAAAD//BwAAAAAAD///+AAAAAAAAAAAAAAAf/8AAAAAAD/+BgAAAAAAD////AAAAAAAAAAAAAAAf/8AAAAAAD/8AAAAAAAAD////AAAAAAAAAAAAAAAf/8AAAAAAD/8AAAAAAAAD////AAAAAAAAAAAAAAA//4AAAAAAB/4AAAAAAAAD////AAAAAAAAAAAAAAA//wAAAAAAA/wAAAAAAAAB////AAAAAAAAAAAAAAA//gAAAAAAA/gAAAAAAAAB/h//AAAAAAAAAAAAAAA//gAAAAAAA/AAAAAAAAAB8A/+AAAAAAAAAAAAAAA/8AAAAAAAAAAAAAAAAAAAAAf8AAAAAAAAAAAAAAB/8AAAAAAAAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAB/4AAAAAAAAAAAAAAAAAAAAAD4AAOAAAAAAAAAAAB/gAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAB+AAAAAAAAAAAAAAAAAAAAAAA4AAYAAAAAAAAAAAD/AAAAAAAAAAAAAAAAAAAAAAAYAAwAAAAAAAAAAAB8AAAAAAAAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAAAAHwAAA//+Dv8AAAAAAAAAAAAAAAAGAAAAAAAAAAAD//+D///////wAAAAAAAAAAAAAAA3AAAAAAAAAAD///8f////////+AAAAAAAAAAAAAB/gAAAABQ///////9//////////+AAAAAAAAAFgwAXwAAAAH///////////////////+AAAAAAA8QB////gAAAAf///////////////////wAAAAA////////+AAAAP////////////////////AAAAHf///////4AAAAP/////////////////////gAAAB////////wAAHg//////////////////////gAAAAP///////8AA/gH////////////////////+AAAAB/////////8AAf//////////////////////gAAAP//////////v////////////////////////+A/wH/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////';
+  var bin = atob(LAND), mask = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) mask[i] = bin.charCodeAt(i);
+  function isLand(lat, lon) {
+    var r = Math.floor((90 - lat) / 1.5), c = Math.floor((lon + 180) / 1.5);
+    r = Math.max(0, Math.min(119, r)); c = ((c % 240) + 240) % 240;
+    var k = r * 240 + c;
+    return (mask[k >> 3] >> (7 - (k & 7))) & 1;
+  }
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  /* ---------- cases ribbon ---------- */
+  var stage = document.getElementById('stage'), dotsEl = document.getElementById('dots');
+  var all = Array.prototype.slice.call(stage.querySelectorAll('.case'));
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.tabs button'));
+  var list = all.slice(), cur = 0, rp = 0, lastStep = 0, lastWheel = 0;
+
+  function renderDots() {
+    dotsEl.innerHTML = '';
+    if (list.length < 2) return;
+    list.forEach(function (a, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Show ' + a.querySelector('h3').textContent);
+      b.setAttribute('aria-pressed', String(i === cur));
+      b.appendChild(document.createElement('span'));
+      b.addEventListener('click', function () { go(i); });
+      dotsEl.appendChild(b);
+    });
+  }
+  function go(i) {
+    lastStep = performance.now(); cur = i;
+    Array.prototype.forEach.call(dotsEl.children, function (b, j) { b.setAttribute('aria-pressed', String(j === cur)); });
+  }
+  function stepCase(dir) {
+    var c = Math.max(0, Math.min(list.length - 1, cur + dir));
+    if (c === cur) return false;
+    go(c); return true;
+  }
+  function applyFilter(f) {
+    list = all.filter(function (a) { return f === 'all' || a.dataset.kind === f; });
+    all.forEach(function (a) { a.style.display = list.indexOf(a) >= 0 ? '' : 'none'; });
+    tabBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === f)); });
+    cur = 0; rp = 0; renderDots();
+  }
+  tabBtns.forEach(function (b) { b.addEventListener('click', function () { applyFilter(b.dataset.filter); }); });
+  renderDots();
+
+  window.addEventListener('wheel', function (e) {
+    var n = list.length; if (n < 2) return;
+    var t = e.target; if (!t || !t.closest || !t.closest('.case')) return;
+    var raw = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    var dy = e.deltaMode === 1 ? raw * 40 : raw; if (Math.abs(dy) < 2) return;
+    var dir = dy > 0 ? 1 : -1;
+    if ((dir > 0 && cur >= n - 1) || (dir < 0 && cur <= 0)) return;
+    e.preventDefault();
+    var now = performance.now(), fresh = now - lastWheel > 180;
+    lastWheel = now;
+    if (fresh && now - lastStep > 550) stepCase(dir);
+  }, { passive: false });
+  var tx = 0, ty = 0;
+  window.addEventListener('touchstart', function (e) { var t = e.touches[0]; tx = t.clientX; ty = t.clientY; }, { passive: true });
+  window.addEventListener('touchend', function (e) {
+    if (!e.target || !stage.contains(e.target)) return;
+    var t = e.changedTouches[0], dx = t.clientX - tx, dy = t.clientY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) stepCase(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
+  function ribbon(dt) {
+    var n = list.length; if (!n) return;
+    rp += (cur - rp) * (reduce ? 1 : Math.min(1, dt * 6));
+    for (var i = 0; i < n; i++) {
+      var el = list[i], d = i - rp, a = Math.abs(d), w = el.offsetWidth || 600;
+      var x = d * 0.32 * w, sc = 1 - Math.min(1, a) * 0.1, op = Math.max(0, Math.min(1, 1.6 - a * 2)), ry = -Math.max(-1, Math.min(1, d)) * 14;
+      el.style.transform = 'translateX(' + x.toFixed(1) + 'px) rotateY(' + ry.toFixed(2) + 'deg) scale(' + sc.toFixed(4) + ')';
+      el.style.opacity = '1';
+      if (el.firstElementChild) el.firstElementChild.style.opacity = op.toFixed(3);
+      if (el.lastElementChild) el.lastElementChild.style.opacity = Math.max(0, 1 - a * 3).toFixed(3);
+      el.style.zIndex = String(100 - Math.round(a * 10));
+      el.style.pointerEvents = a < 0.5 ? 'auto' : 'none';
+    }
+  }
+
+  /* ---------- globe ---------- */
+  var places = [{"id": "ru", "title": "Learning materials store for kids", "lat": 55.75, "lon": 37.6}, {"id": "vn", "title": "myB \u2014 budget and tasks", "lat": 11.94, "lon": 108.44}, {"id": "rf", "title": "Runforge \u2014 cloud for coding agents", "lat": 21.03, "lon": 105.85}], sel = null;
+  var placeBtns = Array.prototype.slice.call(document.querySelectorAll('#places .place'));
+  var placesEl = document.getElementById('places');
+  placeBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      sel = sel === b.dataset.id ? null : b.dataset.id;
+      placeBtns.forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.id === sel)); });
+      placesEl.classList.toggle('has-sel', !!sel);
+    });
+  });
+  var pts = [], st = 1.6, D = Math.PI / 180;
+  for (var lat = -84; lat <= 84; lat += st) {
+    var cl = Math.cos(lat * D), dl = st / Math.max(0.2, cl);
+    for (var lon = -180; lon < 180; lon += dl) {
+      if (!isLand(lat, lon)) continue;
+      pts.push(cl * Math.sin(lon * D), Math.sin(lat * D), cl * Math.cos(lon * D));
+    }
+  }
+  var P = new Float32Array(pts), step = st * D, lon0 = 55, lat0 = 22;
+  var cv = document.getElementById('akston-globe');
+  var drag = null, vel = 0, latRest = 22;
+  function clearSel() {
+    sel = null;
+    placeBtns.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    placesEl.classList.remove('has-sel');
+  }
+  if (cv) {
+    cv.addEventListener('pointerdown', function (e) {
+      drag = { x: e.clientX, y: e.clientY, lon: lon0, lat: lat0, R: cv.clientWidth * 0.44 || 200, t: performance.now(), px: e.clientX };
+      vel = 0; cv.style.cursor = 'grabbing';
+      try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+      if (sel) clearSel();
+    });
+    cv.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var k = 180 / Math.PI / drag.R;
+      lon0 = drag.lon - (e.clientX - drag.x) * k;
+      if (e.pointerType === 'mouse') lat0 = Math.max(-60, Math.min(70, drag.lat + (e.clientY - drag.y) * k));
+      var now = performance.now(), dtm = Math.max(1, now - drag.t);
+      vel = -((e.clientX - drag.px) * k) / (dtm / 1000); drag.t = now; drag.px = e.clientX;
+    });
+    var up = function () {
+      if (!drag) return;
+      if (performance.now() - drag.t > 80) vel = 0;
+      vel = Math.max(-240, Math.min(240, vel));
+      latRest = lat0; drag = null; cv.style.cursor = 'grab';
+    };
+    cv.addEventListener('pointerup', up);
+    cv.addEventListener('pointercancel', up);
+  }
+
+  function frame(time, dt) {
+    if (!cv) return;
+    var box = cv.getBoundingClientRect();
+    if (box.bottom < 0 || box.top > (window.innerHeight || 4000)) return;
+    var w = cv.clientWidth; if (!w) return;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    if (cv.width !== Math.round(w * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(w * dpr); }
+    var ctx = cv.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, w);
+    var sp = null; for (var q = 0; q < places.length; q++) if (places[q].id === sel) sp = places[q];
+    var k = Math.min(1, dt * 2.5);
+    if (drag) {
+      // the pointer handlers move the globe directly
+    } else if (sp) {
+      var dd = ((sp.lon - lon0 + 540) % 360) - 180;
+      lon0 += dd * k; lat0 += (Math.max(-20, Math.min(40, sp.lat)) - lat0) * k;
+    } else if (Math.abs(vel) > 0.5) {
+      lon0 += vel * dt; vel *= Math.exp(-dt * 2.5);
+    } else {
+      vel = 0;
+      if (!reduce) lon0 += dt * 6;
+      lat0 += (latRest - lat0) * k;
+    }
+    var a = lon0 * D, b = lat0 * D, ca = Math.cos(a), sa = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b);
+    var R = w * 0.44, cx = w / 2, cy = w / 2, dot = Math.max(1.2, R * step * 0.36);
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fillStyle = '#F5F5F7'; ctx.fill();
+    var lx = -0.45, ly = 0.55, lz = 0.70, buckets = [[], [], [], [], [], []];
+    for (var i = 0; i < P.length; i += 3) {
+      var x = P[i], y = P[i + 1], z = P[i + 2];
+      var x1 = x * ca - z * sa, z1 = x * sa + z * ca;
+      var y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb;
+      if (z2 <= 0.02) continue;
+      var lam = Math.max(0, x1 * lx + y2 * ly + z2 * lz);
+      buckets[Math.min(5, Math.floor((0.35 + 0.65 * lam) * 6))].push(cx + x1 * R, cy - y2 * R, 0.5 + 0.5 * z2);
+    }
+    var alphas = [0.45, 0.55, 0.66, 0.78, 0.9, 1];
+    for (var bi = 0; bi < 6; bi++) {
+      var bk = buckets[bi]; if (!bk.length) continue;
+      ctx.fillStyle = 'rgba(0,0,0,' + alphas[bi] + ')';
+      ctx.beginPath();
+      for (var j = 0; j < bk.length; j += 3) { var rr = dot * bk[j + 2]; ctx.moveTo(bk[j] + rr, bk[j + 1]); ctx.arc(bk[j], bk[j + 1], rr, 0, Math.PI * 2); }
+      ctx.fill();
+    }
+    var rects = [];
+    places.forEach(function (p) {
+      var pl = p.lat * D, pn = p.lon * D, x = Math.cos(pl) * Math.sin(pn), y = Math.sin(pl), z = Math.cos(pl) * Math.cos(pn);
+      var x1 = x * ca - z * sa, z1 = x * sa + z * ca, y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb;
+      if (z2 >= 0.05) rects.push([cx + x1 * R - 9, cy - y2 * R - 9, 18, 18, p.id]);
+    });
+    places.forEach(function (p, idx) {
+      var pl = p.lat * D, pn = p.lon * D;
+      var x = Math.cos(pl) * Math.sin(pn), y = Math.sin(pl), z = Math.cos(pl) * Math.cos(pn);
+      var x1 = x * ca - z * sa, z1 = x * sa + z * ca;
+      var y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb;
+      if (z2 < 0.05) return;
+      var sx = cx + x1 * R, sy = cy - y2 * R, fade = Math.min(1, z2 * 3);
+      var on = !sp || sp.id === p.id;
+      var ph = reduce ? 0.5 : (time * 0.6 + idx * 0.5) % 1;
+      ctx.beginPath(); ctx.arc(sx, sy, 6 + ph * 20, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(0,0,0,' + (0.45 * (1 - ph) * fade) + ')'; ctx.lineWidth = 1.2; ctx.stroke();
+      ctx.beginPath(); ctx.arc(sx, sy, 7.5, 0, Math.PI * 2); ctx.fillStyle = 'rgba(255,255,255,' + fade + ')'; ctx.fill();
+      ctx.beginPath(); ctx.arc(sx, sy, 5, 0, Math.PI * 2); ctx.fillStyle = 'rgba(0,0,0,' + fade + ')'; ctx.fill();
+      if (!on || z2 < 0.3) return;
+      var left = sx > w * 0.6, dir = left ? -1 : 1;
+      ctx.font = '500 14px -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif';
+      try { ctx.letterSpacing = '-0.15px'; } catch (e) {}
+      var tw = ctx.measureText(p.title).width, ph2 = 34, pw = tw + 28;
+      var gx = 0, px0 = 0, py0 = 0, vv = -1, cands = [[dir, -1], [-dir, -1], [dir, 1], [-dir, 1]];
+      for (var ci = 0; ci < cands.length; ci++) {
+        var dd = cands[ci][0]; vv = cands[ci][1];
+        gx = sx + dd * 16; px0 = dd < 0 ? gx - pw : gx; py0 = vv < 0 ? sy - ph2 - 14 : sy + 14;
+        px0 = Math.max(4, Math.min(w - pw - 4, px0));
+        var hit = rects.some(function (r) { return r[4] !== p.id && px0 < r[0] + r[2] + 6 && px0 + pw + 6 > r[0] && py0 < r[1] + r[3] + 6 && py0 + ph2 + 6 > r[1]; });
+        if (!hit) break;
+      }
+      gx = Math.max(px0 + 10, Math.min(px0 + pw - 10, gx)); rects.push([px0, py0, pw, ph2]);
+      ctx.beginPath(); ctx.moveTo(sx + (gx > sx ? 6 : -6), sy + vv * 6); ctx.lineTo(gx, vv < 0 ? py0 + ph2 : py0);
+      ctx.strokeStyle = 'rgba(0,0,0,' + (0.35 * fade) + ')'; ctx.lineWidth = 1; ctx.stroke();
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(px0, py0, pw, ph2, ph2 / 2); else ctx.rect(px0, py0, pw, ph2);
+      ctx.fillStyle = 'rgba(255,255,255,' + (0.96 * fade) + ')'; ctx.fill();
+      ctx.strokeStyle = 'rgba(0,0,0,' + (0.1 * fade) + ')'; ctx.stroke();
+      ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.fillStyle = 'rgba(0,0,0,' + fade + ')';
+      ctx.fillText(p.title, px0 + 14, py0 + ph2 / 2 + 0.5);
+      try { ctx.letterSpacing = '0px'; } catch (e) {}
+    });
+  }
+
+  var last = 0;
+  function loop(t) {
+    requestAnimationFrame(loop);
+    var dt = last ? Math.min(0.05, (t - last) / 1000) : 0;
+    last = t;
+    ribbon(dt);
+    frame(t / 1000, dt);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
