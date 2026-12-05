@@ -215,9 +215,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
     rp += (cur - rp) * (reduce ? 1 : Math.min(1, dt * 6));
     for (var i = 0; i < n; i++) {
       var el = list[i], d = i - rp, a = Math.abs(d), w = el.offsetWidth || 600;
-      var x = d * 0.32 * w, sc = 1 - Math.min(1, a) * 0.1, op = Math.max(0, 1 - a * 1.7), ry = -Math.max(-1, Math.min(1, d)) * 14;
+      var x = d * 0.32 * w, sc = 1 - Math.min(1, a) * 0.1, op = Math.max(0, Math.min(1, 1.6 - a * 2)), ry = -Math.max(-1, Math.min(1, d)) * 14;
       el.style.transform = 'translateX(' + x.toFixed(1) + 'px) rotateY(' + ry.toFixed(2) + 'deg) scale(' + sc.toFixed(4) + ')';
-      el.style.opacity = op.toFixed(3);
+      el.style.opacity = '1';
+      if (el.firstElementChild) el.firstElementChild.style.opacity = op.toFixed(3);
+      if (el.lastElementChild) el.lastElementChild.style.opacity = Math.max(0, 1 - a * 3).toFixed(3);
       el.style.zIndex = String(100 - Math.round(a * 10));
       el.style.pointerEvents = a < 0.5 ? 'auto' : 'none';
     }
