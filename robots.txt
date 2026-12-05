@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akston.agency/sitemap.xml
