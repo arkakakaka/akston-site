@@ -27,7 +27,7 @@ a{color:#000;text-decoration:none}a:hover{color:#6E6E73}
 .frow{white-space:nowrap}@media (max-width:520px){.frow{display:flex!important;flex-wrap:wrap;justify-content:space-between;row-gap:10px}.frow>div:first-child{flex-basis:100%}}.frow a{color:#6E6E73}.frow a:hover{color:#000}
 a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3px}
 
-.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:999px;font-family:inherit;font-size:15px;font-weight:500;letter-spacing:-0.01em;cursor:pointer;background:transparent;color:#6E6E73}
+.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:999px;font-family:inherit;font-size:15px;font-weight:500;letter-spacing:-0.01em;cursor:pointer;background:transparent;color:#424245}
 .tabs button[aria-pressed="true"]{background:#fff;color:#000;box-shadow:0 1px 3px rgba(0,0,0,0.12)}
 .flip span{position:absolute;left:0;right:0;top:0;white-space:nowrap;transition:transform .8s cubic-bezier(0.28,0.11,0.32,1),opacity .6s cubic-bezier(0.28,0.11,0.32,1)}
 .flip .cat{transform:translateY(-70%);opacity:0;transition-delay:.06s}
@@ -44,42 +44,112 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 #akston-globe{cursor:grab;touch-action:pan-y}
 #akston-globe.dragging{cursor:grabbing}
 @media (prefers-reduced-motion: reduce){.flip span{transition:none}}
-:root{color-scheme:only light}
-.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+:root{color-scheme:only light;--t2:#424245;--t3:#6E6E73;--line:#D2D2D7;--soft:#F5F5F7;--pad:clamp(20px,4vw,40px)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
 .nav-cta{background:#000;color:#fff!important;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:-0.01em;line-height:1}
 .nav-cta:hover{background:#333}
 @media (max-width:600px){.nav-cta{display:none}}
-.hero{padding:clamp(64px,10vw,152px) 0 clamp(48px,6vw,88px)}
-.hero h1{margin:0;font-size:clamp(46px,8.4vw,124px);font-weight:700;line-height:.94;letter-spacing:-0.062em}
+.hero{padding:clamp(56px,8vw,120px) 0 clamp(44px,5vw,72px)}
+.hero h1{margin:0;font-size:clamp(46px,9vw,128px);font-weight:700;line-height:.92;letter-spacing:-0.064em}
 .hero-row{margin-top:clamp(28px,3.4vw,52px);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 48px}
-.hero-sub{margin:0;font-size:clamp(24px,2.7vw,38px);font-weight:600;line-height:1.1;letter-spacing:-0.035em;color:#86868B}
+.hero-sub{margin:0;font-size:clamp(24px,2.7vw,38px);font-weight:600;line-height:1.1;letter-spacing:-0.035em;color:var(--t3)}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;font-size:16px;letter-spacing:-0.01em}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:#000;color:#fff!important;font-weight:500}
 .btn:hover{background:#333}
 .tlink{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
-.big{margin:0;font-size:clamp(36px,4.4vw,56px);font-weight:700;line-height:1;letter-spacing:-0.055em}
-.sec{padding:clamp(80px,10vw,152px) 0 0}
-.lede{margin:0;font-size:clamp(19px,1.6vw,22px);line-height:1.4;letter-spacing:-0.018em;color:#6E6E73;max-width:26em}
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(40px,7vw,112px)}
-.two>div:first-child{display:flex;flex-direction:column;gap:20px}
-.rows{border-top:1px solid #D2D2D7}
-.rows>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 32px;padding:26px 0;border-bottom:1px solid #D2D2D7}
-.rows h3{margin:0;font-size:21px;font-weight:600;line-height:1.25;letter-spacing:-0.03em}
-.rows h3 small{display:block;margin-top:4px;font-size:14px;font-weight:500;letter-spacing:-0.01em;color:#86868B}
-.rows p{margin:0;font-size:17px;line-height:1.45;letter-spacing:-0.012em;color:#6E6E73}
-.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(40px,7vw,112px);border-top:1px solid #D2D2D7;margin-top:clamp(36px,4vw,56px)}
-.why>div{padding:28px 0 34px;border-bottom:1px solid #D2D2D7;display:flex;flex-direction:column;gap:10px}
-.why h3{margin:0;font-size:21px;font-weight:600;line-height:1.25;letter-spacing:-0.03em}
-.why p{margin:0;font-size:17px;line-height:1.45;letter-spacing:-0.012em;color:#6E6E73;max-width:30em}
-.steps{list-style:none;margin:clamp(36px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:40px 28px}
-.steps li{border-top:1.5px solid #000;padding-top:18px;display:flex;flex-direction:column;gap:10px}
-.steps .n{font-size:15px;font-weight:600;color:#86868B;font-variant-numeric:tabular-nums;letter-spacing:-0.01em}
-.steps h3{margin:0;font-size:19px;font-weight:600;line-height:1.25;letter-spacing:-0.028em}
-.steps p{margin:0;font-size:15px;line-height:1.5;letter-spacing:-0.01em;color:#6E6E73}
+.big{margin:0;font-size:clamp(44px,5.6vw,80px);font-weight:700;line-height:.95;letter-spacing:-0.058em;text-wrap:balance}
+.sec{padding:clamp(96px,11vw,168px) 0 0}
+.lede{margin:0;font-size:clamp(19px,1.7vw,24px);line-height:1.35;letter-spacing:-0.022em;color:var(--t2);max-width:22em}
+
+/* work */
+#work{--cw:min(1200px,calc(100vw - 2 * var(--pad)));--ph:calc(var(--cw) * 0.5625)}
 .work-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px}
+#stage{position:relative;height:calc(var(--ph) + 132px);overflow:hidden;perspective:1600px;margin-top:clamp(28px,3vw,44px)}
+.case{position:absolute;left:50%;top:0;width:var(--cw);margin-left:calc(var(--cw) / -2);will-change:transform,opacity;transform-origin:50% 45%}
+.shot{height:var(--ph);box-sizing:border-box;padding:4% 6%;background:var(--soft);border-radius:clamp(20px,2.4vw,32px);display:flex;align-items:center;justify-content:center}
+.shot img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+.cap{display:flex;align-items:baseline;justify-content:space-between;gap:4px 24px;margin-top:22px;padding:0 4px}
+.cap h3{margin:0;font-size:clamp(22px,2.2vw,30px);font-weight:700;line-height:1.15;letter-spacing:-0.045em}
+.flip{position:relative;display:block;flex:none;width:220px;height:26px;overflow:hidden;font-size:17px;line-height:26px;letter-spacing:-0.012em;color:var(--t2);text-align:right}
+#dots{position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;gap:2px}
+.more{display:flex;justify-content:center;margin-top:18px;font-size:16px;letter-spacing:-0.01em}
+@media (max-width:700px){
+#work{--cw:calc(100vw - 32px);--ph:calc(var(--cw) * 0.74)}
+.shot{padding:5% 4%;border-radius:22px}
+.cap{flex-direction:column;align-items:flex-start;margin-top:16px}
+.flip{width:100%;text-align:left}
+#stage{height:calc(var(--ph) + 150px)}
+}
+
+/* what we do */
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(40px,7vw,112px)}
+.two>div:first-child{display:flex;flex-direction:column;gap:22px;position:sticky;top:112px;align-self:start}
+.rows{border-top:1px solid var(--line)}
+.row{border-bottom:1px solid var(--line)}
+.row summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0 0;cursor:default}
+.row summary::-webkit-details-marker{display:none}
+.row h3{margin:0;font-size:clamp(22px,2vw,28px);font-weight:700;line-height:1.15;letter-spacing:-0.042em}
+.row h3 small{display:block;margin-top:6px;font-size:14px;font-weight:500;letter-spacing:-0.01em;color:var(--t3)}
+.row p{margin:12px 0 0;padding-bottom:28px;font-size:17px;line-height:1.5;letter-spacing:-0.012em;color:var(--t2);max-width:34em}
+.pm{display:none}
+
+/* why */
+.band{background:var(--soft);padding:clamp(80px,9vw,136px) 0;margin-top:clamp(16px,2vw,32px)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(36px,4vw,56px)}
+.tile{background:#fff;border-radius:clamp(22px,2vw,28px);padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;gap:20px;min-height:clamp(220px,19vw,280px);box-sizing:border-box}
+.tile h3{margin:0;font-size:clamp(26px,2.5vw,36px);font-weight:700;line-height:1.04;letter-spacing:-0.052em;max-width:11em}
+.tile p{margin:auto 0 0;font-size:17px;line-height:1.5;letter-spacing:-0.012em;color:var(--t2);max-width:30em}
+
+/* how */
+.steps{list-style:none;margin:clamp(40px,4.4vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:44px 28px}
+.steps li{border-top:1.5px solid #000;padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.steps .n{font-size:clamp(40px,4vw,60px);font-weight:700;line-height:1;letter-spacing:-0.06em;color:#000;font-variant-numeric:tabular-nums}
+.steps h3{margin:8px 0 0;font-size:20px;font-weight:700;line-height:1.2;letter-spacing:-0.032em}
+.steps p{margin:0;font-size:15px;line-height:1.5;letter-spacing:-0.01em;color:var(--t2)}
+
+/* closing block */
+.cta{position:relative;overflow:hidden;background:#000;color:#fff;border-radius:28px}
+.cta-in{position:relative;z-index:1;max-width:1200px;margin:0 auto;box-sizing:border-box;padding:clamp(72px,9vw,136px) clamp(24px,5vw,64px);min-height:clamp(460px,44vw,640px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px}
+.cta h2{margin:0;font-size:clamp(52px,7.6vw,116px);font-weight:700;line-height:.9;letter-spacing:-0.066em;max-width:6.4em;text-wrap:balance}
+.cta p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.4;letter-spacing:-0.02em;color:#B0B0B5;max-width:23em}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:10px;font-size:16px;letter-spacing:-0.01em}
+.btn-w{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:#fff;color:#000!important;font-weight:500}
+.btn-w:hover{background:#E8E8ED}
+.cta .tlink{color:#fff}.cta .tlink:hover{color:#B0B0B5}
+#cta-globe{position:absolute;right:-9%;top:50%;width:min(58vw,800px);aspect-ratio:1/1;transform:translateY(-36%);pointer-events:none}
+
 @media (max-width:1020px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:860px){.two,.rows>div{grid-template-columns:1fr}.why{grid-template-columns:1fr}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}.hero-row{align-items:flex-start}}
+@media (max-width:860px){
+.two{grid-template-columns:1fr}
+.two>div:first-child{position:static}
+.row summary{cursor:pointer;padding:22px 0}
+.row[open] summary{padding-bottom:0}
+.row p{padding-bottom:24px}
+.pm{display:block;flex:none;width:34px;height:34px;border-radius:50%;background:var(--soft);position:relative}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-0.75px 0 0 -6px;background:#000;transition:transform .25s}
+.pm::after{transform:rotate(90deg)}
+.row[open] .pm::after{transform:rotate(0)}
+}
+@media (min-width:761px) and (max-width:1000px){#cta-globe{right:-24%;transform:translateY(-20%)}}
+@media (max-width:760px){
+.cta-in{min-height:0;padding-bottom:calc((100vw - 40px) * 0.56 + 16px)}
+#cta-globe{width:130%;right:auto;left:50%;top:auto;bottom:0;transform:translate(-50%,57%)}
+}
+@media (max-width:700px){
+.tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:clamp(32px,8vw,40px) calc(-1 * var(--pad)) 0;padding:0 var(--pad) 4px;scroll-padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tiles::-webkit-scrollbar{display:none}
+.tile{flex:0 0 80%;scroll-snap-align:start;min-height:260px}
+}
+@media (max-width:560px){
+.steps{grid-template-columns:1fr;gap:0}
+.steps li{display:grid;grid-template-columns:62px minmax(0,1fr);column-gap:10px;row-gap:6px;border-top:0;padding:0 0 30px;position:relative}
+.steps li::before{content:"";position:absolute;left:21px;top:54px;bottom:10px;width:1.5px;background:var(--line)}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child::before{display:none}
+.steps .n{grid-row:1 / 3;font-size:44px}
+.steps h3{margin:6px 0 0}
+}
+@media (prefers-reduced-motion: reduce){.pm::before,.pm::after{transition:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Akston","url":"https://akston.agency/","logo":"https://akston.agency/apple-touch-icon.png","email":"hello@akston.agency","description":"Akston designs and builds apps and websites with payments built in.","sameAs":["https://www.instagram.com/akston.agency/","https://clutch.co/profile/akston"]}</script>
 </head>
@@ -117,32 +187,22 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 <h2 class="big" id="work-title">Selected work</h2>
 <div class="tabs" role="group" aria-label="Filter work" style="align-self: flex-start; display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: #F5F5F7; border-radius: 999px"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="apps" aria-pressed="false">Apps</button><button type="button" data-filter="web" aria-pressed="false">Websites</button></div>
 </div>
-<div style="position: relative; margin-top: clamp(24px, 3vw, 40px)">
-<div id="stage" style="position: relative; height: calc(clamp(300px, 52vw, 780px) * 0.631 + 112px); overflow: hidden; perspective: 1600px">
-<article class="case" data-kind="apps" style="position: absolute; left: 50%; top: 0; width: clamp(300px, 52vw, 780px); margin-left: calc(clamp(300px, 52vw, 780px) / -2); will-change: transform, opacity; transform-origin: 50% 45%">
-<img src="/myb-macbook-iphone.webp" alt="myB on a MacBook and an iPhone: week calendar on the Mac, budget on the iPhone" width="1596" height="1007" draggable="false" style="width: 100%; height: auto; display: block; user-select: none">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 8px; text-align: center">
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em">myB — budget and tasks</h3>
-<span class="flip" style="position: relative; display: block; width: 100%; height: 24px; overflow: hidden; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #6E6E73"><span class="geo">Vietnam</span><span class="cat">Productivity app</span></span>
-</div>
+<div id="stage">
+<article class="case" data-kind="apps">
+<div class="shot"><img src="/myb-macbook-iphone.webp" alt="myB on a MacBook and an iPhone: week calendar on the Mac, budget on the iPhone" width="1596" height="1007" draggable="false"></div>
+<div class="cap"><h3>myB — budget and tasks</h3><span class="flip"><span class="geo">Vietnam</span><span class="cat">Productivity app</span></span></div>
 </article>
-<article class="case" data-kind="web" style="position: absolute; left: 50%; top: 0; width: clamp(300px, 52vw, 780px); margin-left: calc(clamp(300px, 52vw, 780px) / -2); will-change: transform, opacity; transform-origin: 50% 45%; opacity: 0">
-<img src="/store-studio-display.webp" alt="Catalog of handwriting workbooks for kids, shown on an Apple Studio Display" width="1596" height="1007" draggable="false" style="width: 100%; height: auto; display: block; user-select: none" loading="lazy">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 8px; text-align: center">
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em">Learning materials store for kids</h3>
-<span class="flip" style="position: relative; display: block; width: 100%; height: 24px; overflow: hidden; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #6E6E73"><span class="geo">Russia</span><span class="cat">E‑commerce</span></span>
-</div>
+<article class="case" data-kind="web" style="opacity: 0">
+<div class="shot"><img src="/store-studio-display.webp" alt="Catalog of handwriting workbooks for kids, shown on an Apple Studio Display" width="1596" height="1007" draggable="false" loading="lazy"></div>
+<div class="cap"><h3>Learning materials store for kids</h3><span class="flip"><span class="geo">Russia</span><span class="cat">E‑commerce</span></span></div>
 </article>
-<article class="case" data-kind="web" style="position: absolute; left: 50%; top: 0; width: clamp(300px, 52vw, 780px); margin-left: calc(clamp(300px, 52vw, 780px) / -2); will-change: transform, opacity; transform-origin: 50% 45%; opacity: 0">
-<img src="/runforge-studio-display.webp" alt="Runforge website about cloud machines for coding agents, shown on an Apple Studio Display" width="1596" height="1007" draggable="false" style="width: 100%; height: auto; display: block; user-select: none" loading="lazy">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 8px; text-align: center">
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em">Runforge — cloud for coding agents</h3>
-<span class="flip" style="position: relative; display: block; width: 100%; height: 24px; overflow: hidden; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #6E6E73"><span class="geo">Vietnam</span><span class="cat">AI infrastructure</span></span>
-</div>
+<article class="case" data-kind="web" style="opacity: 0">
+<div class="shot"><img src="/runforge-studio-display.webp" alt="Runforge website about cloud machines for coding agents, shown on an Apple Studio Display" width="1596" height="1007" draggable="false" loading="lazy"></div>
+<div class="cap"><h3>Runforge — cloud for coding agents</h3><span class="flip"><span class="geo">Vietnam</span><span class="cat">AI infrastructure</span></span></div>
 </article>
-<div id="dots" role="group" aria-label="Choose a case" style="position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; gap: 2px"></div>
+<div id="dots" role="group" aria-label="Choose a case"></div>
 </div>
-</div>
+<div class="more"><a class="tlink" href="/works">See all work</a></div>
 </section>
 
 <section class="sec" aria-labelledby="svc-title">
@@ -152,20 +212,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 <p class="lede">We design and engineer digital products with payments at their core.</p>
 </div>
 <div class="rows">
-<div><h3>Payment integrations<small>Our core expertise</small></h3><p>Cards, Apple Pay and Google Pay, subscriptions, crypto and local methods, connected to the right providers for your markets and tested on real scenarios before launch.</p></div>
-<div><h3>Digital products</h3><p>From idea to a first version your customers pay for. We shape the scope, design it, build it and keep improving it with you.</p></div>
-<div><h3>Mobile applications</h3><p>iOS and Android apps, from prototype to release on the App Store and Google Play.</p></div>
-<div><h3>Websites and platforms</h3><p>Landing pages, online stores, customer accounts and admin panels built to sell and to grow with the business.</p></div>
-<div><h3>Interface and product design</h3><p>Clear interfaces and design systems, with checkout and every payment state thought through.</p></div>
+<details class="row" open><summary><h3>Payment integrations<small>Our core expertise</small></h3><span class="pm" aria-hidden="true"></span></summary><p>Cards, Apple Pay and Google Pay, subscriptions, crypto and local methods, connected to the right providers for your markets and tested on real scenarios before launch.</p></details>
+<details class="row" open><summary><h3>Digital products</h3><span class="pm" aria-hidden="true"></span></summary><p>From idea to a first version your customers pay for. We shape the scope, design it, build it and keep improving it with you.</p></details>
+<details class="row" open><summary><h3>Mobile applications</h3><span class="pm" aria-hidden="true"></span></summary><p>iOS and Android apps, from prototype to release on the App Store and Google Play.</p></details>
+<details class="row" open><summary><h3>Websites and platforms</h3><span class="pm" aria-hidden="true"></span></summary><p>Landing pages, online stores, customer accounts and admin panels built to sell and to grow with the business.</p></details>
+<details class="row" open><summary><h3>Interface and product design</h3><span class="pm" aria-hidden="true"></span></summary><p>Clear interfaces and design systems, with checkout and every payment state thought through.</p></details>
 </div>
 </div>
 </section>
 
-<section id="world" style="background: #FFFFFF; color: #000000; overflow: hidden">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(32px, 4vw, 56px) clamp(20px, 4vw, 40px) clamp(48px, 6vw, 88px); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 56px)">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: clamp(36px, 4.4vw, 56px); font-weight: 700; line-height: 1; letter-spacing: -0.055em">We work worldwide</h2>
-</div>
+<section id="world" aria-labelledby="world-title" style="overflow: hidden">
+<div class="wrap" style="padding-top: clamp(96px, 11vw, 168px); padding-bottom: clamp(40px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 56px)">
+<h2 class="big" id="world-title">We work worldwide</h2>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px">
 <div style="flex: 1 1 520px; min-width: 0; display: flex; justify-content: center">
 <canvas id="akston-globe" role="img" aria-label="A rotating globe with project markers in Russia and Vietnam. Drag to turn it." style="width: 100%; max-width: 640px; aspect-ratio: 1 / 1; display: block; cursor: grab; touch-action: pan-y"></canvas>
@@ -177,19 +235,19 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 </div>
 </section>
 
-<section class="sec" aria-labelledby="why-title">
+<section class="band" aria-labelledby="why-title">
 <div class="wrap">
 <h2 class="big" id="why-title">Why Akston</h2>
-<div class="why">
-<div><h3>Payments from day one</h3><p>We build payments into the architecture from the start instead of bolting them on a week before launch.</p></div>
-<div><h3>Talk to the people who build it</h3><p>You talk directly to the people designing and building your product, with no chain of managers in between.</p></div>
-<div><h3>Everything is in the contract</h3><p>Scope, timeline and payment stages are agreed before we start. No surprises halfway through.</p></div>
-<div><h3>Your code, your accounts</h3><p>At handover you get the source code, accounts and documentation. The product is yours.</p></div>
+<div class="tiles" role="region" aria-label="Why Akston" tabindex="0">
+<div class="tile"><h3>Payments from day one</h3><p>We build payments into the architecture from the start instead of bolting them on a week before launch.</p></div>
+<div class="tile"><h3>Talk to the people who build it</h3><p>You talk directly to the people designing and building your product, with no chain of managers in between.</p></div>
+<div class="tile"><h3>Everything is in the contract</h3><p>Scope, timeline and payment stages are agreed before we start. No surprises halfway through.</p></div>
+<div class="tile"><h3>Your code, your accounts</h3><p>At handover you get the source code, accounts and documentation. The product is yours.</p></div>
 </div>
 </div>
 </section>
 
-<section class="sec" aria-labelledby="how-title" style="padding-bottom: clamp(48px, 6vw, 96px)">
+<section class="sec" aria-labelledby="how-title" style="padding-bottom: clamp(56px, 7vw, 104px)">
 <div class="wrap">
 <h2 class="big" id="how-title">How we work</h2>
 <ol class="steps">
@@ -203,16 +261,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 </section>
 </main>
 
-<section id="contact" style="padding: clamp(24px, 4vw, 56px) 20px 0">
-<div style="background: #000000; color: #FFFFFF; border-radius: 28px">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(80px, 10vw, 150px) clamp(20px, 4vw, 40px); display: flex; justify-content: center">
-<div style="min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
-<h2 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 500; line-height: 1.2; letter-spacing: -0.025em"><span style="color: #86868B">Have a project in mind?</span> Let’s build it together.</h2>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 20px; font-size: 15px">
-<a href="https://myb-book.netlify.app/#utJuuHazw4Yc8n" target="_blank" rel="noopener" style="background: #FFFFFF; color: #000000; padding: 13px 18px; border-radius: 6px; font-weight: 500; letter-spacing: -0.01em">Book a call</a>
-<span style="color: #A1A1A6">or</span>
-<a href="mailto:hello@akston.agency" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px">drop us an email</a>
-</div>
+<section id="contact" style="padding: 0 20px">
+<div class="cta">
+<canvas id="cta-globe" aria-hidden="true"></canvas>
+<div class="cta-in">
+<h2>Let’s get you paid.</h2>
+<p>Tell us what you’re building. We’ll come back with the scope, the timeline and the payment setup it needs.</p>
+<div class="acts">
+<a class="btn-w" href="https://myb-book.netlify.app/#utJuuHazw4Yc8n" target="_blank" rel="noopener">Book a call</a>
+<a class="tlink" href="mailto:hello@akston.agency">hello@akston.agency</a>
 </div>
 </div>
 </div>
@@ -325,7 +382,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
   var places = [{"id": "ru", "title": "Learning materials store for kids", "lat": 55.75, "lon": 37.6}, {"id": "vn", "title": "myB \u2014 budget and tasks", "lat": 11.94, "lon": 108.44}, {"id": "rf", "title": "Runforge \u2014 cloud for coding agents", "lat": 21.03, "lon": 105.85}], sel = null;
   var placeBtns = Array.prototype.slice.call(document.querySelectorAll('#places .place'));
   var placesEl = document.getElementById('places');
+  var hov = null;
   placeBtns.forEach(function (b) {
+    var on = function () { hov = b.dataset.id; }, off = function () { if (hov === b.dataset.id) hov = null; };
+    b.addEventListener('pointerenter', on); b.addEventListener('pointerleave', off);
+    b.addEventListener('focus', on); b.addEventListener('blur', off);
     b.addEventListener('click', function () {
       sel = sel === b.dataset.id ? null : b.dataset.id;
       placeBtns.forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.id === sel)); });
@@ -432,14 +493,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
       var on = !sp || sp.id === p.id;
       var ph = reduce ? 0.5 : (time * 0.6 + idx * 0.5) % 1;
       ctx.beginPath(); ctx.arc(sx, sy, 6 + ph * 20, 0, Math.PI * 2);
-      ctx.strokeStyle = 'rgba(0,0,0,' + (0.45 * (1 - ph) * fade) + ')'; ctx.lineWidth = 1.2; ctx.stroke();
+      ctx.strokeStyle = 'rgba(0,0,0,' + (0.3 * (1 - ph) * fade) + ')'; ctx.lineWidth = 1; ctx.stroke();
       ctx.beginPath(); ctx.arc(sx, sy, 7.5, 0, Math.PI * 2); ctx.fillStyle = 'rgba(255,255,255,' + fade + ')'; ctx.fill();
       ctx.beginPath(); ctx.arc(sx, sy, 5, 0, Math.PI * 2); ctx.fillStyle = 'rgba(0,0,0,' + fade + ')'; ctx.fill();
-      if (!on || z2 < 0.3) return;
+      if (z2 < 0.3 || !(sp ? sp.id === p.id : hov === p.id)) return;
       var left = sx > w * 0.6, dir = left ? -1 : 1;
-      ctx.font = '500 14px -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif';
+      ctx.font = '500 13px -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif';
       try { ctx.letterSpacing = '-0.15px'; } catch (e) {}
-      var tw = ctx.measureText(p.title).width, ph2 = 34, pw = tw + 28;
+      var tw = ctx.measureText(p.title).width, ph2 = 30, pw = tw + 24;
       var gx = 0, px0 = 0, py0 = 0, vv = -1, cands = [[dir, -1], [-dir, -1], [dir, 1], [-dir, 1]];
       for (var ci = 0; ci < cands.length; ci++) {
         var dd = cands[ci][0]; vv = cands[ci][1];
@@ -457,10 +518,63 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
       ctx.strokeStyle = 'rgba(0,0,0,' + (0.1 * fade) + ')'; ctx.stroke();
       ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       ctx.fillStyle = 'rgba(0,0,0,' + fade + ')';
-      ctx.fillText(p.title, px0 + 14, py0 + ph2 / 2 + 0.5);
+      ctx.fillText(p.title, px0 + 12, py0 + ph2 / 2 + 0.5);
       try { ctx.letterSpacing = '0px'; } catch (e) {}
     });
   }
+
+  /* ---------- closing block globe (static, light dots on black) ---------- */
+  var cg = document.getElementById('cta-globe'), cgW = 0;
+  function drawCta() {
+    if (!cg) return;
+    var w = cg.clientWidth; if (!w || w === cgW) return; cgW = w;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    cg.width = Math.round(w * dpr); cg.height = Math.round(w * dpr);
+    var c = cg.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, w);
+    var ga = 82 * D, gb = 26 * D, ca = Math.cos(ga), sa = Math.sin(ga), cb = Math.cos(gb), sb = Math.sin(gb);
+    var R = w * 0.44, cx = w / 2, cy = w / 2, dot = Math.max(1, R * step * 0.34);
+    c.beginPath(); c.arc(cx, cy, R, 0, Math.PI * 2); c.fillStyle = 'rgba(255,255,255,0.04)'; c.fill();
+    var bk = [[], [], [], [], [], []], al = [0.10, 0.15, 0.21, 0.28, 0.36, 0.45];
+    for (var i = 0; i < P.length; i += 3) {
+      var x = P[i], y = P[i + 1], z = P[i + 2];
+      var x1 = x * ca - z * sa, z1 = x * sa + z * ca, y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb;
+      if (z2 <= 0.02) continue;
+      var lam = Math.max(0, x1 * -0.45 + y2 * 0.55 + z2 * 0.7);
+      bk[Math.min(5, Math.floor((0.35 + 0.65 * lam) * 6))].push(cx + x1 * R, cy - y2 * R, 0.5 + 0.5 * z2);
+    }
+    for (var q = 0; q < 6; q++) {
+      if (!bk[q].length) continue;
+      c.fillStyle = 'rgba(255,255,255,' + al[q] + ')'; c.beginPath();
+      for (var j = 0; j < bk[q].length; j += 3) { var rr = dot * bk[q][j + 2]; c.moveTo(bk[q][j] + rr, bk[q][j + 1]); c.arc(bk[q][j], bk[q][j + 1], rr, 0, Math.PI * 2); }
+      c.fill();
+    }
+    places.forEach(function (pp) {
+      var pl = pp.lat * D, pn = pp.lon * D, x = Math.cos(pl) * Math.sin(pn), y = Math.sin(pl), z = Math.cos(pl) * Math.cos(pn);
+      var x1 = x * ca - z * sa, z1 = x * sa + z * ca, y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb;
+      if (z2 < 0.05) return;
+      var sx = cx + x1 * R, sy = cy - y2 * R;
+      c.beginPath(); c.arc(sx, sy, 11, 0, Math.PI * 2); c.strokeStyle = 'rgba(255,255,255,0.35)'; c.lineWidth = 1; c.stroke();
+      c.beginPath(); c.arc(sx, sy, 4.5, 0, Math.PI * 2); c.fillStyle = '#fff'; c.fill();
+    });
+  }
+  drawCta();
+  var rzT = 0;
+  window.addEventListener('resize', function () { clearTimeout(rzT); rzT = setTimeout(drawCta, 150); });
+
+  /* ---------- services: open on desktop, accordion on phones ---------- */
+  var mqd = window.matchMedia('(min-width: 861px)');
+  var accs = Array.prototype.slice.call(document.querySelectorAll('.row'));
+  function setAcc() {
+    accs.forEach(function (d, i) {
+      d.open = mqd.matches || i === 0;
+      d.querySelector('summary').tabIndex = mqd.matches ? -1 : 0;
+    });
+  }
+  accs.forEach(function (d) {
+    d.querySelector('summary').addEventListener('click', function (e) { if (mqd.matches) e.preventDefault(); });
+  });
+  setAcc();
+  if (mqd.addEventListener) mqd.addEventListener('change', setAcc); else if (mqd.addListener) mqd.addListener(setAcc);
 
   var last = 0, gOn = true, rOn = true;
   if ('IntersectionObserver' in window) {
