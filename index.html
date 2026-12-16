@@ -37,7 +37,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #0071E3;outline-offset:3p
 .case:hover .flip .geo{transition-delay:0s}
 .place{width:100%;display:flex;align-items:flex-start;gap:12px;padding:14px 0;background:transparent;border:0;color:#000;font-family:inherit;cursor:pointer;text-align:left;transition:opacity .2s}
 #places.has-sel .place:not([aria-pressed="true"]){opacity:.45}
-.pdot{flex:none;width:7px;height:7px;margin-top:5px;border-radius:50%;background:#000}
+.pdot{flex:none;width:8px;height:8px;margin-top:6px;border-radius:50%;background:#000}
 .place[aria-pressed="true"] .pdot{box-shadow:0 0 0 5px rgba(0,0,0,0.12)}
 #akston-globe{cursor:grab;touch-action:pan-y}
 #akston-globe.dragging{cursor:grabbing}
@@ -68,15 +68,15 @@ html{scroll-padding-top:96px}
 /* hero */
 .hero{padding-top:clamp(56px,7vw,112px)}
 .hero h1{margin:0;font-size:clamp(40px,9.2vw,128px);font-weight:700;line-height:.92;letter-spacing:-0.064em;text-wrap:balance}
-.hero-row{margin-top:clamp(32px,3.6vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:32px 56px}
+.hero-row{margin-top:clamp(48px,5vw,80px);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:44px 56px}
 .hero-sub{margin:0;font-size:clamp(24px,2.6vw,36px);font-weight:600;line-height:1.1;letter-spacing:-0.035em;text-wrap:balance}
-.hero-note{margin:14px 0 0;font-size:clamp(17px,1.4vw,20px);line-height:1.45;letter-spacing:-0.015em;color:var(--t2);max-width:27em}
+.hero-note{margin:20px 0 0;font-size:clamp(17px,1.4vw,20px);line-height:1.45;letter-spacing:-0.015em;color:var(--t2);max-width:27em}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
 @media (max-width:760px){.hero-row{grid-template-columns:1fr}}
 @media (max-width:600px){.hero h1{font-size:clamp(40px,13vw,60px);line-height:.94}.hero h1 br{display:none}}
 
 /* work */
-#work{padding-top:clamp(72px,8vw,128px);--cw:min(1200px,calc(100vw - 2 * var(--pad)));--ph:calc(var(--cw) * 0.5625)}
+#work{padding-top:clamp(72px,8vw,128px);--cw:min(1200px,calc(100vw - 2 * var(--pad)));--ph:calc(var(--cw) * 0.6)}
 .work-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px;margin-bottom:clamp(28px,3vw,44px)}
 #stage{position:relative;height:calc(var(--ph) + 108px);overflow:hidden;perspective:1600px}
 .case{position:absolute;left:50%;top:0;width:var(--cw);margin-left:calc(var(--cw) / -2);will-change:transform,opacity;transform-origin:50% 45%}
@@ -96,7 +96,7 @@ html{scroll-padding-top:96px}
 .arr:disabled{opacity:.35;cursor:default}
 .arr svg{width:16px;height:16px;display:block}
 @media (max-width:700px){
-#work{--cw:calc(100vw - 24px);--ph:calc(var(--cw) * 0.74)}
+#work{--cw:calc(100vw - 24px);--ph:calc(var(--cw) * 0.78)}
 .shot{border-radius:20px}
 .shot img{width:var(--wm);bottom:var(--bm)}
 .cap{flex-direction:column;margin-top:16px}
@@ -128,14 +128,15 @@ html{scroll-padding-top:96px}
 .steps li{display:grid;grid-template-columns:clamp(96px,11vw,176px) minmax(0,4fr) minmax(0,6fr);column-gap:clamp(24px,3vw,48px);align-items:baseline;padding:clamp(24px,2.4vw,32px) 0;border-bottom:1px solid var(--line)}
 .steps .n{font-size:clamp(44px,5vw,72px);font-weight:700;line-height:.9;letter-spacing:-0.06em;font-variant-numeric:tabular-nums}
 .steps h3{margin:0;font-size:clamp(22px,2vw,28px);font-weight:700;line-height:1.15;letter-spacing:-0.04em}
-.steps p{margin:0;font-size:clamp(17px,1.3vw,19px);line-height:1.5;letter-spacing:-0.014em;color:var(--t2);max-width:34em}
+.steps p{margin:0;font-size:clamp(18px,1.5vw,21px);line-height:1.5;letter-spacing:-0.014em;color:var(--t2);max-width:34em}
 
 /* closing */
 .close{background:#000;color:#fff;padding:var(--sec) 0 clamp(48px,5vw,72px);margin-top:var(--sec)}
 .close h2{margin:0;font-size:clamp(56px,12.4vw,190px);font-weight:700;line-height:.86;letter-spacing:-0.07em;text-wrap:balance;max-width:7.2em}
 .close-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:28px clamp(40px,7vw,112px);margin-top:clamp(64px,8vw,128px);padding-top:clamp(24px,2.4vw,32px);border-top:1px solid #3A3A3C}
 .close p{margin:0;font-size:clamp(18px,1.5vw,21px);line-height:1.45;letter-spacing:-0.016em;color:#B0B0B5;max-width:26em}
-.close .acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.close .acts{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px}
+.close .btn{min-height:64px;padding:0 38px;font-size:19px;font-weight:600;letter-spacing:-0.02em}
 .close .tlink{color:#fff}
 .close .tlink:hover{color:#B0B0B5}
 .close a:focus-visible{outline-color:#fff}
@@ -220,15 +221,15 @@ html{scroll-behavior:auto}
 </div>
 <div id="stage" class="rv rv-s" tabindex="-1">
 <article class="case" data-kind="apps">
-<a class="shot" href="/works" style="--w:76%;--b:6%;--wm:92%;--bm:10%" aria-label="View case: myB — budget and tasks"><img src="case-myb.webp" alt="myB on a MacBook and an iPhone: week calendar on the Mac, budget on the iPhone" width="2000" height="1253" draggable="false" fetchpriority="high"></a>
+<a class="shot" href="/works" style="--w:86%;--b:4%;--wm:99%;--bm:8%" aria-label="View case: myB — budget and tasks"><img src="case-myb.webp" alt="myB on a MacBook and an iPhone: week calendar on the Mac, budget on the iPhone" width="2000" height="1253" draggable="false" fetchpriority="high"></a>
 <div class="cap"><div><h3>myB — budget and tasks</h3><span class="flip"><span class="geo">Vietnam</span><span class="cat">Productivity app</span></span></div><a class="tlink" href="/works">View case</a></div>
 </article>
 <article class="case" data-kind="web" style="opacity: 0">
-<a class="shot" href="/works" style="--w:72%;--b:0%;--wm:92%;--bm:0%" aria-label="View case: Learning materials store for kids"><img src="case-store.webp" alt="Catalog of handwriting workbooks for kids, shown on an Apple Studio Display" width="2000" height="1253" draggable="false" loading="lazy"></a>
+<a class="shot" href="/works" style="--w:81%;--b:0%;--wm:99%;--bm:0%" aria-label="View case: Learning materials store for kids"><img src="case-store.webp" alt="Catalog of handwriting workbooks for kids, shown on an Apple Studio Display" width="2000" height="1253" draggable="false" loading="lazy"></a>
 <div class="cap"><div><h3>Learning materials store for kids</h3><span class="flip"><span class="geo">Russia</span><span class="cat">E‑commerce</span></span></div><a class="tlink" href="/works">View case</a></div>
 </article>
 <article class="case" data-kind="web" style="opacity: 0">
-<a class="shot" href="/works" style="--w:72%;--b:0%;--wm:92%;--bm:0%" aria-label="View case: Runforge — cloud for coding agents"><img src="case-runforge.webp" alt="Runforge website about cloud machines for coding agents, shown on an Apple Studio Display" width="2000" height="1253" draggable="false" loading="lazy"></a>
+<a class="shot" href="/works" style="--w:81%;--b:0%;--wm:99%;--bm:0%" aria-label="View case: Runforge — cloud for coding agents"><img src="case-runforge.webp" alt="Runforge website about cloud machines for coding agents, shown on an Apple Studio Display" width="2000" height="1253" draggable="false" loading="lazy"></a>
 <div class="cap"><div><h3>Runforge — cloud for coding agents</h3><span class="flip"><span class="geo">Vietnam</span><span class="cat">AI infrastructure</span></span></div><a class="tlink" href="/works">View case</a></div>
 </article>
 </div>
@@ -266,7 +267,7 @@ html{scroll-behavior:auto}
 <canvas id="akston-globe" role="img" aria-label="A rotating globe with project markers in Russia and Vietnam. Drag to turn it." style="width: 100%; max-width: 640px; aspect-ratio: 1 / 1; display: block; cursor: grab; touch-action: pan-y"></canvas>
 </div>
 <div style="flex: 1 1 320px; min-width: 0">
-<div id="places" role="group" aria-label="Projects on the globe" style="display: flex; flex-direction: column; gap: 4px"><button type="button" class="place" data-id="ru" aria-pressed="false"><span class="pdot"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 12px; letter-spacing: -0.01em; color: #6E6E73">Russia</span><span style="font-size: 19px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.2">Learning materials store for kids</span><span style="font-size: 13px; letter-spacing: -0.01em; color: #6E6E73">Website, e‑commerce</span></span></button><button type="button" class="place" data-id="vn" aria-pressed="false"><span class="pdot"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 12px; letter-spacing: -0.01em; color: #6E6E73">Vietnam</span><span style="font-size: 19px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.2">myB — budget and tasks</span><span style="font-size: 13px; letter-spacing: -0.01em; color: #6E6E73">iOS and macOS app</span></span></button><button type="button" class="place" data-id="rf" aria-pressed="false"><span class="pdot"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 12px; letter-spacing: -0.01em; color: #6E6E73">Vietnam</span><span style="font-size: 19px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.2">Runforge — cloud for coding agents</span><span style="font-size: 13px; letter-spacing: -0.01em; color: #6E6E73">Website, AI infrastructure</span></span></button></div>
+<div id="places" role="group" aria-label="Projects on the globe" style="display: flex; flex-direction: column; gap: 4px"><button type="button" class="place" data-id="ru" aria-pressed="false"><span class="pdot"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 13px; letter-spacing: -0.01em; color: #6E6E73">Russia</span><span style="font-size: clamp(22px, 2vw, 26px); font-weight: 700; letter-spacing: -0.042em; line-height: 1.15">Learning materials store for kids</span><span style="font-size: 15px; letter-spacing: -0.01em; color: #6E6E73">Website, e‑commerce</span></span></button><button type="button" class="place" data-id="vn" aria-pressed="false"><span class="pdot"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 13px; letter-spacing: -0.01em; color: #6E6E73">Vietnam</span><span style="font-size: clamp(22px, 2vw, 26px); font-weight: 700; letter-spacing: -0.042em; line-height: 1.15">myB — budget and tasks</span><span style="font-size: 15px; letter-spacing: -0.01em; color: #6E6E73">iOS and macOS app</span></span></button><button type="button" class="place" data-id="rf" aria-pressed="false"><span class="pdot"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 13px; letter-spacing: -0.01em; color: #6E6E73">Vietnam</span><span style="font-size: clamp(22px, 2vw, 26px); font-weight: 700; letter-spacing: -0.042em; line-height: 1.15">Runforge — cloud for coding agents</span><span style="font-size: 15px; letter-spacing: -0.01em; color: #6E6E73">Website, AI infrastructure</span></span></button></div>
 </div>
 </div>
 </div>
