@@ -306,6 +306,14 @@ html{scroll-behavior:auto}
  .cs3-gal .mf{--ar:var(--arm,var(--ard))}
  .wk-close{margin-top:48px}
 }
+/* end of case: back link left, project link right */
+.cs-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-top:clamp(32px,3.4vw,48px)}
+.cs-end .back{margin:0}
+.cs-btn{min-width:184px;gap:8px}
+.cs-btn svg{width:16px;height:16px;flex:none}
+.cs-soon{background:var(--soft);color:var(--t3)!important;cursor:default;pointer-events:none;user-select:none}
+@media (max-width:480px){.cs-end .cs-btn{flex:1 1 100%}}
+html{scroll-padding-top:96px;scroll-padding-bottom:96px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "Runforge", "headline": "Runforge — AI & Developer Tools", "description": "Cloud infrastructure for AI-powered coding agents.", "url": "https://akston.agency/works/runforge", "image": "https://akston.agency/media/og/runforge.png", "genre": "AI & Developer Tools", "creator": {"@type": "Organization", "name": "Akston", "url": "https://akston.agency/"}, "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Works", "item": "https://akston.agency/works/"}, {"@type": "ListItem", "position": 2, "name": "Runforge", "item": "https://akston.agency/works/runforge"}]}]}</script>
 </head>
@@ -337,6 +345,10 @@ html{scroll-behavior:auto}
 <figure class="full"><div class="mf" style="--bg:#0C1A31;--ard:2400 / 1350;--arm:1440 / 1800;view-transition-name:media-runforge"><picture><source media="(max-width:760px)" type="image/webp" srcset="/media/work/cards/runforge.webp" width="1440" height="1800"><source media="(max-width:760px)" srcset="/media/work/cards/runforge.png" width="1440" height="1800"><source type="image/webp" srcset="/media/work/runforge/hero.webp"><img src="/media/work/runforge/hero.png" alt="The Runforge website on an open iPhone Duo in the light theme and a closed one in the dark theme" width="2400" height="1350" loading="eager" fetchpriority="high" decoding="async"></picture></div></figure>
 <figure class="full rv rv-s"><div class="mf" style="--bg:transparent;--ard:2400 / 1500"><picture><source type="image/webp" srcset="/media/work/runforge/desktop.webp"><img src="/media/work/runforge/desktop.png" alt="The Runforge website in Safari on a MacBook" width="2400" height="1500" loading="lazy" decoding="async"></picture></div></figure>
 </div></div>
+<div class="wrap"><nav class="cs-end rv" aria-label="Project navigation">
+<a class="back" href="/works/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>Back to works</a>
+<a class="btn cs-btn" href="https://runforge.space/" target="_blank" rel="noopener">Visit website<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+</nav></div>
 </article>
 </main>
 
@@ -388,7 +400,7 @@ html{scroll-behavior:auto}
     }
   }
   var fab = document.querySelector('.fab'), top = document.querySelector('.top');
-  var endEls = [document.getElementById('contact'), document.querySelector('footer')];
+  var endEls = [document.querySelector('.cs-end'), document.getElementById('contact'), document.querySelector('footer')];
   if (fab && top && hasIO) {
     var seen = new Map();
     var fio = new IntersectionObserver(function (es) {
