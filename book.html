@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://crrqausxktmmvwcpofgn.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Book a consultation — Akston</title>
+<meta name="description" content="Schedule a consultation with Akston to discuss your digital product, website, app or payment integration.">
+<link rel="canonical" href="https://akston.agency/book">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Akston">
+<meta property="og:title" content="Book a consultation — Akston">
+<meta property="og:description" content="Schedule a consultation with Akston to discuss your digital product, website, app or payment integration.">
+<meta property="og:url" content="https://akston.agency/book">
+<meta property="og:image" content="https://akston.agency/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/akston-booking/booking.css?v=2">
+</head>
+<body>
+<div class="akston-booking">
+
+<header class="akston-booking__header">
+<div class="akston-booking__wrap akston-booking__bar">
+<a class="akston-booking__logo" href="/" aria-label="Akston home">akston</a>
+<a class="akston-booking__back" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg><span class="akston-booking__back-long">Back to akston.agency</span><span class="akston-booking__back-short">Back</span></a>
+</div>
+</header>
+
+<main class="akston-booking__main">
+
+<div id="ab-booking">
+<section class="akston-booking__intro" aria-labelledby="ab-title">
+<div class="akston-booking__wrap">
+<h1 class="akston-booking__title" id="ab-title">Let’s talk about your project.</h1>
+<p class="akston-booking__lede">Choose a time that works for you. We’ll discuss your product, goals, current stage and how Akston can help.</p>
+</div>
+</section>
+
+<section class="akston-booking__wrap" aria-label="Book a time">
+<div class="akston-booking__grid">
+
+<div class="akston-booking__aside">
+<div>
+<p class="akston-booking__dur" id="ab-dur">30 min consultation</p>
+<p class="akston-booking__place" id="ab-place">Video call</p>
+<div class="akston-booking__durs" id="ab-durs" role="group" aria-label="Duration" hidden></div>
+</div>
+<div class="akston-booking__tz">
+<label class="akston-booking__label" for="ab-tz">Time zone</label>
+<div class="akston-booking__select">
+<select id="ab-tz" name="tz"></select>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+</div>
+<p class="akston-booking__hint" id="ab-tz-hint">Detected from your device</p>
+</div>
+</div>
+
+<div class="akston-booking__widget">
+<div class="akston-booking__panel" id="ab-panel" aria-busy="true">
+<div class="akston-booking__state"><p>Loading available times…</p>
+<noscript><p>Booking needs JavaScript. You can also email us at <a href="mailto:hello@akston.agency">hello@akston.agency</a>.</p></noscript>
+</div>
+</div>
+
+<form class="akston-booking__form" id="ab-form" novalidate hidden>
+<h2>Your details</h2>
+<p class="akston-booking__when" id="ab-when"></p>
+<div class="akston-booking__fields">
+<div class="akston-booking__field">
+<label for="ab-name">Name</label>
+<input id="ab-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="ab-name-err">
+<p class="akston-booking__err" id="ab-name-err" hidden>Please enter your name</p>
+</div>
+<div class="akston-booking__field">
+<label for="ab-email">Email</label>
+<input id="ab-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="120" required aria-describedby="ab-email-err">
+<p class="akston-booking__err" id="ab-email-err" hidden>Please enter a valid email</p>
+</div>
+<div class="akston-booking__field is-wide">
+<label for="ab-company">Company or project name <span>(optional)</span></label>
+<input id="ab-company" name="company" type="text" autocomplete="organization" maxlength="100">
+</div>
+<div class="akston-booking__field is-wide">
+<label for="ab-about">Short project description <span>(optional)</span></label>
+<textarea id="ab-about" name="about" rows="4" maxlength="480"></textarea>
+</div>
+<div class="akston-booking__trap" aria-hidden="true"><label for="ab-web">Website</label><input id="ab-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
+</div>
+<div class="akston-booking__submit">
+<button class="akston-booking__btn" id="ab-submit" type="submit">Book consultation</button>
+<p class="akston-booking__fine" id="ab-fine" hidden>You’ll receive a calendar invitation with a Google Meet link.</p>
+</div>
+<p class="akston-booking__formnote" id="ab-formnote" role="alert" hidden></p>
+</form>
+</div>
+
+
+</div>
+</section>
+</div>
+
+<section class="akston-booking__done" id="ab-done" aria-labelledby="ab-done-title" hidden>
+<div class="akston-booking__wrap">
+<h1 class="akston-booking__title" id="ab-done-title" tabindex="-1">You’re booked.</h1>
+<p class="akston-booking__lede" id="ab-done-text"></p>
+<dl class="akston-booking__facts" id="ab-facts"></dl>
+<div class="akston-booking__done-cta"><a class="akston-booking__btn" href="/">Back to Akston</a></div>
+</div>
+</section>
+
+</main>
+
+<footer class="akston-booking__footer">
+<div class="akston-booking__wrap">
+<div class="akston-booking__frow">
+<div class="akston-booking__fbrand">
+<span class="akston-booking__logo">akston</span>
+<p>Digital products with payments at their core.</p>
+</div>
+<nav class="akston-booking__flinks" aria-label="Footer">
+<a href="/privacy">Privacy Policy</a>
+<a href="/">akston.agency</a>
+</nav>
+</div>
+<p class="akston-booking__copy">© 2026 Akston</p>
+</div>
+</footer>
+
+<div class="akston-booking__sr" id="ab-live" aria-live="polite" aria-atomic="true"></div>
+</div>
+<script src="/akston-booking/booking.js?v=2"></script>
+</body>
+</html>
